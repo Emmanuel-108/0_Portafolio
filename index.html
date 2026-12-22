@@ -26,10 +26,6 @@
   </header>
 
   <body>
-    <!-- Responsivness -->
-    <div id="mobile-overlay">
-      <p>This content is currently not availble for mobile devices and/or small screens. Please visit the site from a Desktop full view.</p>
-    </div>
     <!-- Navbar -->
     <div class="navbar navbar-expand-sm navbar-light navbar-portafolio">
       <div class="container-fluid">
@@ -62,7 +58,7 @@
       </div>
       <div class="section-bio">
         <p class="bio-header">Hi! I’m Emanuel 👋</p>
-        <p>I’m a Full-Stack and QA Engineer with a background in Business Informatics and over 7 years of combined professional experience in Web Development, Quality Assurance Testing, and Business Intelligence 🚀</p>
+        <p>I’m a Full-Stack and QA Engineer with a background in Business Informatics and over 8 years of combined professional experience in Web Development, Quality Assurance Testing, and Business Intelligence 🚀</p>
         <p>In my professional roles, I have carried out Quality Assurance Testing projects, developed Websites, created Dashboards for Data Analytics, and managed Databases.</p>
         <p>I'm currently focused on Test Automation, API Testing, and Agile QA workflows, combining hands-on testing expertise across Functional, Regression, E2E, and Smoke scenarios with Playwright automation integrated into CI/CD pipelines. Additionally, I integrate Claude Code to bring AI into my test case generation process and accelerate release cycles.</p>
         <p>Looking forward to connecting and collaborating on exciting projects 😎</p>
@@ -70,6 +66,42 @@
       <div class="section-projects" id="projects">
         <p class="section-top">Projects</p>
         <!-- Project # 1 -->
+        <div class="project-body">
+          <h1>EasyBoards</h1>
+          <div class="button-group">
+            <a href="https://github.com/Emmanuel-108/EasyBoards" target="_blank" class="pill-btn">
+              <i class="fa-brands fa-github fa-beat"></i>
+              <span>View code</span>
+            </a>
+            <a href="#" class="pill-btn pill-btn--active" id="eb-view-project">
+              <i class="fa-solid fa-arrow-up-right-from-square fa-shake"></i>
+              <span>View project</span>
+            </a>
+          </div>
+          <div class="projects-cards">
+            <div class="card-project">
+              <img src="./images/EB-main.png" alt="EasyBoards project main photo.">
+            </div>
+            <div class="card-project">
+              <img src="./images/EB-board.png" alt="EasyBoards project board photo.">
+            </div>
+            <div class="card-project">
+              <img src="./images/EB-display.png" alt="EasyBoards board display photo.">
+            </div>
+          </div>
+          <div class="about-section justify-content-left my-4">
+            <p class="about-header">About</p>
+            <p class="about-desc">
+                • Web application to build mood and image boards, drag images onto them, and play each board as a full-screen slideshow.<br>
+                • Implemented image link validation (real images only, private addresses blocked) and automatic resizing of saved pictures.<br>
+                • Designed a responsive layout for desktop, iPad and iPhone with light and dark themes.<br>
+                • Further features: Device Authentication, Active Storage, Terms and Privacy agreements, Statistics table, and themed error pages. <br>
+                <strong>• Added 25 automated tests with Minitest (Ruby library) covering image link validation, board rules, and error handling.</strong><br>
+                <strong>• Added 12 automated tests with Playwright and JavaScript covering user interactions and UI elements. See below for details:</strong>
+            </p>
+          </div>
+        </div>
+        <!-- Project # 2 -->
         <div class="project-body">
           <h1>X-Goal Achiever</h1>
           <div class="button-group">
@@ -103,7 +135,7 @@
             </p>
           </div>
         </div>
-        <!-- Project # 2 -->
+        <!-- Project # 3 -->
         <div class="project-body">
           <h1>GameVault</h1>
           <div class="button-group">
@@ -251,6 +283,13 @@
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
     ></script>
   </body>
+
+  <div class="popup-overlay" id="eb-popup" hidden>
+    <div class="popup-box" role="dialog" aria-modal="true" aria-labelledby="eb-popup-text">
+      <p id="eb-popup-text">Please run project locally - Instructions can be found in the README.md file</p>
+      <button type="button" class="pill-btn pill-btn--active" id="eb-popup-close">Close</button>
+    </div>
+  </div>
 
   <footer>
     <!-- Development rights + Social Media -->
