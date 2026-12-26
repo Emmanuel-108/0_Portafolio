@@ -131,10 +131,6 @@ body {
   box-shadow: 0 2px 0 #222;
 }
 
-.pill-btn--active {
-  background: #fff;
-}
-
 .pill-btn i {
   font-size: 1rem;
 }
@@ -218,10 +214,6 @@ body {
 .pill-btn-s:active {
   transform: translateY(2px);
   box-shadow: 0 2px 0 #222;
-}
-
-.pill-btn-s--active {
-  background: #fff;
 }
 
 .pill-btn-s i {
@@ -507,4 +499,15 @@ img.certificate {
   font-size: 2.5rem;
   line-height: 1;
   cursor: pointer;
+}
+
+/* Centered block of left-aligned bullet points */
+.about-section ul.about-list-centered {
+  display: block;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.25rem;
+  text-align: left;
+  list-style-position: outside;
 }
